@@ -1,0 +1,39 @@
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 150px 0px 150px;
+    background-color: #f0f1ff;
+}
+.top h1{
+    font-size: 38px;
+}
+.top button{
+    width: 11%;
+    padding: 18px;
+    color: white;
+    background-color: #00208a;
+    border-radius: 25px;
+    border: 1px solid #00208a;
+}
+.threeimage{
+    display: flex;
+    padding: 80px 150px 0px 150px;
+    gap: 40px;
+        background-color: #f0f1ff;
+
+}
+.graph{
+    background-color: white;
+    padding: 30px;
+    line-height: 1.8;
+     margin-bottom: 150px;
+
+}
+.red{
+    color: red;
+    font-weight: 800;
+}
+.grey{
+    color: grey;
+}

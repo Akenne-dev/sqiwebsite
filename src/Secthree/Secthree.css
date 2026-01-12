@@ -1,0 +1,22 @@
+.alumni{
+    font-weight: 600;
+    font-size: 29px;
+    color: #333333;
+    padding: 30px 100px 0px 100px;
+    width: 47%;
+}
+.companies{
+    display: flex;
+    align-items: center;
+        padding: 70px 100px 0px 100px;
+        flex-direction: column;
+        gap: 30px;
+
+}
+.companies img{
+    width: 16%;
+}
+.company1{
+    display: flex;
+    gap: 80px;
+}

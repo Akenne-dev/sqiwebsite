@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.hero{
+    display: flex;
+    background-color: #fffef8;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 100px 0px 100px;
+    margin: auto;
+}
+.heror h1{
+    width: 50%;
+    font-size: 66px;
+    font-family: 700;
+    color: #000e42;
+}
+.heror p{
+    width: 60%;
+    font-size: 19px;
+    font-weight: 500;
+}
+.start{
+    width: 17%;
+    padding: 16px;
+    color: white;
+    background-color: #00208a;
+    border: 1px solid #00208a;
+    border-radius: 8px;
+    margin-top: 20px;
+}

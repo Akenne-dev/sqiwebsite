@@ -1,0 +1,65 @@
+.don61 {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 800px;
+    padding: 5% 5% 0% 5%;
+}
+
+.don61 h6 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.don61 a {
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #2EA3F2;
+
+}
+
+.don62 {
+    width: 12%;
+}
+
+.don63 {
+    width: 12%;
+}
+
+.don64 {
+    width: 12%;
+}
+
+.don65 {
+    width: 12%;
+}
+
+.don66 {
+    width: 12%;
+}
+
+.don62 h3 {
+    font-size: 19px;
+    font-weight: 600;
+    color: #00208A;
+
+}
+
+.don62 h4 {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333333;
+}
+
+.don67 {
+    height: 40px;
+    width: 100%;
+    background-color: #050044;
+    color: white;
+    padding: 20px;
+    padding-left: 200px;
+    font-size: 14px;
+    font-weight: 500;
+}

@@ -1,0 +1,74 @@
+.don50 {
+    display: flex;
+    justify-content: space-around;
+    background-color: #090326;
+    height: 600px;
+    padding: 100px;
+}
+.don50 h4{
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 30px;
+}
+.don51 h2{
+    font-size: 39px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+}
+.don51 a{
+    color: #D0A73F;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.don52 h5{
+    color: #D39B00;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+    padding-top: 50px;
+    margin: 10px;
+}
+.don52 p{
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+}
+.don53{
+    background-color: #000b3f;
+    height: 400px;
+    color: white;
+    padding: 100px;
+}
+.don53 h4{
+    font-size: 14px;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+}
+.don54 h2{
+    font-size: 56px;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+    color: white;
+}
+.don54 p{
+    font-size: 14px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 25px;
+}
+.don54 button{
+    background-color: #00208a;
+    height: 50px;
+    border: 20px;
+    width: 150px;
+    border-radius: 100px;
+}

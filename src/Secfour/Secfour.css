@@ -1,0 +1,35 @@
+
+.vid {
+  display: flex;
+  align-items: center;         
+  justify-content: space-evenly;  
+  padding: 40px 100px;
+  background-color: #010442;
+  height: 380px;
+}
+.tour {
+  max-width: 43%;
+  line-height: 1.6;
+}
+.vid h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+}
+
+.vid p {
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+}
+.vid button{
+    width: 21%;
+    padding: 17px;
+    border-radius: 20px;
+    color: white;
+    background-color: #00208a;
+    border: 1px solid #00208a;
+    font-weight: 600;
+    margin: 20px;
+    font-size: 15px;
+}

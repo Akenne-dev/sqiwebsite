@@ -1,0 +1,160 @@
+.testy{
+    padding: 40px 0px 0px 190px;
+    max-width: 46%;
+    color: #333333;
+    line-height: 1.4;
+}
+.testy h3{
+    font-size: 48px;
+    font-family: 600px;
+}
+.testy p{
+    font-size: 16.5px;
+}
+
+.star {
+  display: flex;
+  gap: 30px;
+  padding: 60px 170px;
+}
+
+.star1,
+.star2,
+.star3 {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  flex: 1;
+}
+.star2,
+.star3 {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.star1 img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+.star1 h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.rating {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fbbc04;
+}
+
+.rate {
+  color: #fbbc04;
+}
+
+.google-text {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  color: #555;
+  margin: 10px 0 16px;
+}
+
+.google-text img {
+  height: 18px;
+}
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #1a73e8;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 9px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.google-btn img {
+  height: 18px;
+}
+
+.mage {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.mage img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.magee p {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: blue;
+}
+
+.magee span {
+  font-size: 16px;
+  color: #777;
+}
+
+.stars {
+  color: #fbbc04;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.review {
+  font-size: 16px;
+  color: #000;
+  line-height: 1.6;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .star {
+    flex-direction: column;
+  }
+}
+.don47{
+    display: flex;
+    justify-content: space-evenly;
+    /* width: 20%; */
+    gap: 30px;
+    padding: 200px;
+}
+.don47 h2{
+    color: #333333;
+    font-size: 20px;
+    font-weight: 550;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.don47 img{
+    height: 1000px;
+    width: 300px;
+}
+.don47 p{
+    padding-top: 20px;
+    color: #666666;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.don47 svg{
+    margin-top: 100px;
+}
